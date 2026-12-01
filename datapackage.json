@@ -1,0 +1,45 @@
+{
+  "name": "ruten-medical-product-specs",
+  "title": "Ruten Medical Product Specifications",
+  "description": "Ruten Medical Co., Ltd. is a Guangzhou, China manufacturer of hemostatic dressings, founded in 2011. This dataset lists product specifications for its hemostatic dressing range, with product name, model, material, size and product page URL for each product. The range includes [Z-fold kaolin hemostatic gauze](https://www.rutenmedical.com/products/kaolin-gauze/), kaolin hemostatic pads, chitosan hemostatic gauze, sponge and powder, zeolite hemostatic dressings and gauze, and vented chest seals. See [Ruten Medical](https://www.rutenmedical.com/) for the manufacturer's product pages.",
+  "homepage": "https://www.rutenmedical.com/",
+  "resources": [
+    {
+      "name": "ruten-medical-product-specs",
+      "path": "ruten-medical-product-specs.csv",
+      "title": "Ruten Medical Product Specifications",
+      "description": "Product name, model, material, size and product page URL for Ruten Medical hemostatic dressings.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "product_name",
+            "type": "string",
+            "description": "Product name"
+          },
+          {
+            "name": "model",
+            "type": "string",
+            "description": "Product model"
+          },
+          {
+            "name": "material",
+            "type": "string",
+            "description": "Material or dressing type"
+          },
+          {
+            "name": "size",
+            "type": "string",
+            "description": "Size, where given"
+          },
+          {
+            "name": "product_page",
+            "type": "string",
+            "description": "Product page URL on rutenmedical.com"
+          }
+        ]
+      }
+    }
+  ]
+}
